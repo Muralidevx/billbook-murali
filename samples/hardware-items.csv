@@ -1,0 +1,72 @@
+﻿Name,Type (goods/service),Code,HSN,Unit,Category,GST %,Sale price,Price includes GST (yes/no),Purchase price,Opening stock,Minimum stock,Contractor price,Second unit,Main units in second unit
+"Cement OPC 53, 50 kg",goods,CEM-01,2523,BAG,Cement,18,340,no,290,0,50,325,,
+"Cement PPC, 50 kg",goods,CEM-02,2523,BAG,Cement,18,320,no,272,0,50,305,,
+"White cement, 1 kg",goods,CEM-03,2523,PKT,Cement,18,32,no,23,0,20,29,,
+"Wall putty, 20 kg",goods,CEM-04,3214,BAG,Cement,18,640,no,520,0,10,600,,
+"Tile adhesive, 20 kg",goods,CEM-05,3214,BAG,Cement,18,380,no,300,0,10,355,,
+"Waterproofing liquid, 1 L",goods,CEM-06,3824,PCS,Cement,18,180,no,130,0,10,165,,
+TMT rod 8 mm,goods,STL-01,7214,KG,Steel,18,63,no,54,0,500,60,TON,1000
+TMT rod 10 mm,goods,STL-02,7214,KG,Steel,18,62,no,53,0,500,59,TON,1000
+TMT rod 12 mm,goods,STL-03,7214,KG,Steel,18,62,no,53,0,500,59,TON,1000
+TMT rod 16 mm,goods,STL-04,7214,KG,Steel,18,62,no,53,0,500,59,TON,1000
+Binding wire,goods,STL-05,7217,KG,Steel,18,85,no,68,0,25,80,,
+"GI roofing sheet, 8 ft",goods,STL-06,7210,PCS,Steel,18,720,no,610,0,10,690,,
+"Chicken mesh, 3 ft wide",goods,STL-07,7314,MTR,Steel,18,45,no,32,0,50,41,,
+M-sand,goods,SND-01,2517,CFT,Sand and blocks,5,55,no,42,0,200,52,,
+River sand,goods,SND-02,2505,CFT,Sand and blocks,5,90,no,72,0,200,86,,
+Blue metal jelly 20 mm,goods,SND-03,2517,CFT,Sand and blocks,5,48,no,36,0,200,45,,
+"Solid concrete block, 6 inch",goods,SND-04,6810,PCS,Sand and blocks,18,38,no,29,0,200,36,,
+"PVC pipe 1/2 inch, 10 ft",goods,PIP-01,3917,PCS,Pipes and fittings,18,95,no,66,0,30,86,BUNDLE,25
+"PVC pipe 1 inch, 10 ft",goods,PIP-02,3917,PCS,Pipes and fittings,18,165,no,118,0,30,150,BUNDLE,10
+"PVC pipe 4 inch, 10 ft",goods,PIP-03,3917,PCS,Pipes and fittings,18,520,no,390,0,10,480,,
+"CPVC pipe 3/4 inch, 10 ft",goods,PIP-04,3917,PCS,Pipes and fittings,18,310,no,230,0,20,285,,
+PVC elbow 1 inch,goods,PIP-05,3917,PCS,Pipes and fittings,18,14,no,7,0,50,12,BOX,50
+PVC tee 1 inch,goods,PIP-06,3917,PCS,Pipes and fittings,18,18,no,9.5,0,50,15.5,BOX,50
+PVC coupler 1 inch,goods,PIP-07,3917,PCS,Pipes and fittings,18,10,no,5,0,50,8.5,BOX,50
+"PVC solvent cement, 100 ml",goods,PIP-08,3506,PCS,Pipes and fittings,18,65,no,42,0,20,58,,
+"Water tank, 1000 L",goods,PIP-09,3925,PCS,Pipes and fittings,18,6800,no,5600,0,2,6500,,
+Ball valve 1 inch,goods,TAP-01,8481,PCS,Taps and bath,18,120,no,78,0,15,108,,
+Brass bib tap 1/2 inch,goods,TAP-02,8481,PCS,Taps and bath,18,280,no,195,0,10,255,,
+Shower head,goods,TAP-03,3922,PCS,Taps and bath,18,220,no,145,0,5,200,,
+"Wash basin, white",goods,TAP-04,6910,PCS,Taps and bath,18,1250,no,920,0,3,1180,,
+Teflon tape,goods,TAP-05,3920,PCS,Taps and bath,18,15,no,7,0,50,12,BOX,50
+Wood screw 1 inch,goods,FST-01,7318,PCS,Fasteners,18,1.5,no,0.65,0,500,1.2,BOX,100
+Wood screw 1.5 inch,goods,FST-02,7318,PCS,Fasteners,18,2,no,0.9,0,500,1.6,BOX,100
+Wood screw 2 inch,goods,FST-03,7318,PCS,Fasteners,18,2.5,no,1.2,0,500,2.1,BOX,100
+Wire nail 2 inch,goods,FST-04,7317,KG,Fasteners,18,95,no,70,0,20,88,,
+Wire nail 3 inch,goods,FST-05,7317,KG,Fasteners,18,92,no,68,0,20,85,,
+Bolt and nut M10 x 50 mm,goods,FST-06,7318,PCS,Fasteners,18,12,no,6.5,0,100,10,BOX,50
+Anchor bolt 10 mm,goods,FST-07,7318,PCS,Fasteners,18,18,no,10,0,50,15.5,BOX,50
+Wall plug 6 mm,goods,FST-08,3925,PCS,Fasteners,18,1,no,0.35,0,500,0.7,PKT,100
+Butt hinge 4 inch,goods,DOR-01,8302,PCS,Door fittings,18,95,no,58,0,40,85,BOX,12
+Tower bolt 6 inch,goods,DOR-02,8302,PCS,Door fittings,18,85,no,52,0,20,76,BOX,12
+Aldrop 10 inch,goods,DOR-03,8302,PCS,Door fittings,18,240,no,165,0,10,220,,
+Door handle 6 inch,goods,DOR-04,8302,PCS,Door fittings,18,160,no,102,0,15,145,,
+Padlock 50 mm,goods,DOR-05,8301,PCS,Door fittings,18,220,no,150,0,10,200,,
+Mortise door lock set,goods,DOR-06,8301,SET,Door fittings,18,1450,no,1050,0,3,1350,,
+"Interior emulsion white, 20 L",goods,PNT-01,3209,PCS,Paint,18,2900,no,2300,0,3,2750,,
+"Exterior emulsion white, 20 L",goods,PNT-02,3209,PCS,Paint,18,4200,no,3300,0,3,3950,,
+"Enamel paint, 1 L",goods,PNT-03,3208,PCS,Paint,18,330,no,245,0,10,305,,
+"Wall primer, 20 L",goods,PNT-04,3209,PCS,Paint,18,1650,no,1250,0,3,1550,,
+"Paint thinner, 1 L",goods,PNT-05,3814,PCS,Paint,18,130,no,90,0,10,120,,
+Paint brush 4 inch,goods,PNT-06,9603,PCS,Paint,18,90,no,52,0,15,80,,
+Paint roller 9 inch,goods,PNT-07,9603,PCS,Paint,18,170,no,110,0,10,155,,
+Sandpaper sheet,goods,PNT-08,6805,PCS,Paint,18,15,no,7,0,100,12,,
+House wire 1.5 sq mm,goods,ELE-01,8544,MTR,Electrical,18,22,no,15.5,0,180,20,ROLL,90
+House wire 2.5 sq mm,goods,ELE-02,8544,MTR,Electrical,18,34,no,25,0,180,31,ROLL,90
+"PVC conduit pipe 3/4 inch, 10 ft",goods,ELE-03,3917,PCS,Electrical,18,65,no,42,0,30,58,BUNDLE,25
+Modular switch 6A,goods,ELE-04,8536,PCS,Electrical,18,48,no,30,0,40,43,BOX,20
+Socket 6A,goods,ELE-05,8536,PCS,Electrical,18,85,no,55,0,20,77,BOX,10
+MCB single pole 16A,goods,ELE-06,8536,PCS,Electrical,18,190,no,130,0,10,175,,
+LED bulb 9 W,goods,ELE-07,8539,PCS,Electrical,18,95,no,60,0,20,85,,
+Floor tile 2 x 2 ft,goods,TIL-01,6907,SQFT,Tiles,18,52,no,38,0,160,48,BOX,16
+Wall tile 12 x 18 inch,goods,TIL-02,6907,SQFT,Tiles,18,42,no,31,0,90,39,BOX,9
+"Tile grout, 1 kg",goods,TIL-03,3214,PKT,Tiles,18,55,no,36,0,20,50,,
+"Hammer, 500 g",goods,TOL-01,8205,PCS,Tools,18,260,no,180,0,5,240,,
+Plastering trowel,goods,TOL-02,8205,PCS,Tools,18,120,no,75,0,10,108,,
+Measuring tape 5 m,goods,TOL-03,9017,PCS,Tools,18,150,no,95,0,10,135,,
+Screwdriver set,goods,TOL-04,8205,SET,Tools,18,280,no,190,0,5,255,,
+Masonry drill bit 6 mm,goods,TOL-05,8207,PCS,Tools,18,45,no,26,0,20,40,,
+Cutting wheel 4 inch,goods,TOL-06,6804,PCS,Tools,18,28,no,16,0,40,25,BOX,25
+Delivery to site,service,SRV-01,9965,NOS,Services,18,500,no,0,0,0,500,,
+Loading and unloading,service,SRV-02,9967,NOS,Services,18,300,no,0,0,0,300,,
